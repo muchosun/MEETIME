@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+
+web-demo/node_modules/
+web-demo/dist/
+web-demo/visual-report/
